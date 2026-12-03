@@ -1,0 +1,24 @@
+package ifdemo;
+
+import java.util.Scanner;
+
+public class ifDemo7 {
+    public static void main(String[]args){
+        Scanner sc=new Scanner(System.in);
+
+        int number=sc.nextInt();
+        int result=number%2;
+
+        if(result==0){
+            System.out.println("偶数");
+            int result2=number/2;
+            System.out.println("结果是"+result2);
+        }else{
+            System.out.println("奇数");
+            int result2=number*3+1;
+            System.out.println("结果是"+result2);
+        }
+
+
+    }
+}
